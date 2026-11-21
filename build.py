@@ -137,8 +137,10 @@ import shutil
 output=ROOT/'dist'
 if output.exists(): shutil.rmtree(output)
 output.mkdir()
-for filename in ('index.html','styles.css','app.js','favicon.svg','fleet-spotlight.js','robots.txt','sitemap.xml','about.html','privacy.html','404.html','_headers','stats.js','stats-consent.css'):
+for filename in ('index.html','styles.css','app.js','favicon.svg','fleet-spotlight.js','robots.txt','sitemap.xml','llms.txt','agents.txt','about.html','privacy.html','404.html','_headers','stats.js','stats-consent.css'):
     shutil.copy2(ROOT/filename,output/filename)
+(output/'.well-known').mkdir(exist_ok=True)
+shutil.copy2(ROOT/'.well-known'/'agents.txt',output/'.well-known'/'agents.txt')
 shutil.copy2(ROOT/'public'/'og-image.svg',output/'og-image.svg')
 for lang in languages:
     if lang=='en':continue

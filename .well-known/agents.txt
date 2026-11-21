@@ -1,0 +1,7 @@
+Name: UnixTime
+URL: https://unixtime.othrys.be/
+Description: Private in-browser Unix epoch timestamp converter for seconds, milliseconds, microseconds, and nanoseconds across 6 languages.
+LLMs-Txt: https://unixtime.othrys.be/llms.txt
+Sitemap: https://unixtime.othrys.be/sitemap.xml
+Protocol: public-read-only
+Privacy: zero-tracking-cookies, local-browser-execution, zero-cloud-uploads

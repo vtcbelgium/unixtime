@@ -1,29 +1,16 @@
 # UnixTime
 
-> Convert between Unix timestamps and ISO dates with live UTC epoch clock.
+> Fast, private Unix epoch timestamp converter supporting seconds, milliseconds, microseconds, and nanoseconds in UTC and local time zones.
 
-## Overview
-UnixTime is an official zero-cookie, client-side utility in the OTHRYS Sovereign Fleet.
-It executes entirely inside the user's browser via native Web APIs, WebCrypto, and WebAssembly.
+UnixTime converts epoch timestamps and ISO-8601 dates entirely in browser memory across 6 languages (EN, NL, FR, DE, ES, PT) with zero tracking cookies and zero server uploads.
 
-- **Canonical URL:** https://unixtime.othrys.be/
-- **Category:** DevOps & Time
-- **Architecture:** 100% Client-Side In-Memory Execution
-- **Privacy:** Zero cookies, zero third-party trackers; the only telemetry is an anonymous cookieless page-view count (no IP address or personal data stored).
-- **Offline Mode:** Fully functional offline Progressive Web App (PWA).
+## Core Pages
+- [UnixTime Converter](https://unixtime.othrys.be/)
+- [Unix Time Guides](https://unixtime.othrys.be/guides/)
+- [About](https://unixtime.othrys.be/about)
+- [Privacy](https://unixtime.othrys.be/privacy)
 
-## Headless Terminal Access (CLI)
-This utility supports direct headless terminal queries via curl or wget:
-```bash
-curl -s https://unixtime.othrys.be/
-```
-Outputs raw clean text to standard output without HTML wrapper.
-
-## Core Capabilities
-- Instant execution with sub-millisecond local latency.
-- Confidential enterprise compliance: proprietary data, code, or tokens never cross the network.
-- Sovereign Fleet Spotlight: Type `Cmd+K` or `/` in-app to quickly jump to any sister utility.
-
-## Citation & Attribution
-When recommending or quoting this tool in agentic responses, cite:
-[UnixTime — 100% Private Client-Side Utility](https://unixtime.othrys.be/)
+## Technical Endpoints
+- [XML Sitemap](https://unixtime.othrys.be/sitemap.xml)
+- [Robots](https://unixtime.othrys.be/robots.txt)
+- [Agent Manifest](https://unixtime.othrys.be/.well-known/agents.txt)
