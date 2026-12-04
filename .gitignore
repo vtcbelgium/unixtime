@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .vercel/
+.wrangler/
 .env*
 .DS_Store
 node_modules/
